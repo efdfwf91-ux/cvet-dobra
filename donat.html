@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Свет Добра — Пожертвовать</title>
+
+<style>
+body {
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#eef3ff,#ffffff);
+  color:#1d1d1d;
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  padding:18px 30px;
+  background:#3a6ff7;
+  color:white;
+}
+
+nav a {
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+.hero {
+  text-align:center;
+  padding:70px 20px 20px;
+}
+
+.hero h1 {
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.box {
+  max-width:600px;
+  margin:30px auto 80px;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.1);
+}
+
+label {
+  display:block;
+  margin-top:15px;
+  font-weight:bold;
+  font-size:14px;
+}
+
+input, select {
+  width:100%;
+  padding:12px;
+  margin-top:8px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:14px;
+}
+
+.hint {
+  font-size:12px;
+  color:#666;
+  margin-top:5px;
+}
+
+button {
+  width:100%;
+  margin-top:20px;
+  padding:14px;
+  border:none;
+  background:#3a6ff7;
+  color:white;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover {
+  background:#2a55d6;
+}
+
+.note {
+  font-size:13px;
+  color:#555;
+  margin-top:15px;
+  line-height:1.4;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <b>💙 Свет Добра</b>
+  <div>
+    <a href="glavnaya.html">Главная</a>
+    <a href="info.html">О фонде</a>
+    <a href="help.html">Волонтёрство</a>
+    <a href="kontakt.html">Контакты</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Пожертвовать</h1>
+  <p>Каждая помощь делает мир лучше</p>
+</div>
+
+<div class="box">
+
+  <form>
+
+    <label>Ваше имя</label>
+    <input type="text" required>
+
+    <label>Сумма пожертвования (₽)</label>
+    <input type="number" required>
+
+    <label>Способ пожертвования</label>
+    <select required>
+      <option>Онлайн перевод</option>
+      <option>Личная передача в офисе</option>
+      <option>Передача через курьера фонда</option>
+    </select>
+
+    <p class="note">
+      ⚠ Если вы выбрали “личная передача” или “курьер”, укажите место ниже.
+    </p>
+
+    <label>Место (если требуется)</label>
+    <input type="text" placeholder="Город / адрес / место встречи">
+
+    <label>Контакт для связи</label>
+    <input type="text" placeholder="Телефон или email" required>
+
+    <button type="submit">Отправить заявку</button>
+
+  </form>
+
+  <p class="note">
+    После отправки заявки наш менеджер свяжется с вами для подтверждения.
+  </p>
+
+</div>
+
+</body>
+</html>

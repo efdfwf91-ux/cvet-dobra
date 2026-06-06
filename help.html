@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Свет Добра — Волонтёры</title>
+
+<style>
+body {
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#eef3ff,#ffffff);
+  color:#1d1d1d;
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  padding:18px 30px;
+  background:#3a6ff7;
+  color:white;
+}
+
+nav a {
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+.hero {
+  text-align:center;
+  padding:80px 20px 40px;
+}
+
+.hero h1 {
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.form-box {
+  max-width:600px;
+  margin:40px auto 80px;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.1);
+}
+
+input, select, textarea {
+  width:100%;
+  padding:12px;
+  margin-top:12px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:14px;
+}
+
+textarea {
+  resize:none;
+  height:100px;
+}
+
+button {
+  width:100%;
+  margin-top:20px;
+  padding:14px;
+  border:none;
+  background:#3a6ff7;
+  color:white;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover {
+  background:#2a55d6;
+  transform:translateY(-2px);
+}
+
+.info {
+  max-width:800px;
+  margin:0 auto;
+  text-align:center;
+  padding:0 20px 40px;
+  color:#555;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <b>💙 Свет Добра</b>
+  <div>
+    <a href="glavnaya.html">Главная</a>
+    <a href="info.html">О фонде</a>
+    <a href="donat.html">Пожертвовать</a>
+    <a href="kontakt.html">Контакты</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Стань волонтёром</h1>
+  <p>Помогай людям и меняй жизни вместе с нами</p>
+</div>
+
+<div class="info">
+  <p>
+    Волонтёры фонда «Свет Добра» помогают детям, семьям и пожилым людям.
+    Ты можешь участвовать в сборе помощи, доставке, организации мероприятий и онлайн-поддержке.
+  </p>
+</div>
+
+<div class="form-box">
+  <h2>Заявка на вступление</h2>
+
+  <input type="text" placeholder="Ваше имя">
+  <input type="tel" placeholder="Телефон">
+  <input type="email" placeholder="Email">
+
+  <select>
+    <option>Чем хотите помогать?</option>
+    <option>Помощь детям</option>
+    <option>Помощь пожилым</option>
+    <option>Сбор и доставка помощи</option>
+    <option>Онлайн-волонтёр</option>
+  </select>
+
+  <textarea placeholder="Почему хотите стать волонтёром?"></textarea>
+
+  <button onclick="alert('Заявка отправлена! Мы свяжемся с вами 💙')">
+    Отправить заявку
+  </button>
+</div>
+
+</body>
+</html>

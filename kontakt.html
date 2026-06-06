@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Свет Добра — Контакты</title>
+
+<style>
+body {
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#f0f4ff,#ffffff);
+  color:#1d1d1d;
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  padding:18px 30px;
+  background:#111;
+  color:white;
+}
+
+nav a {
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+.hero {
+  text-align:center;
+  padding:70px 20px 30px;
+}
+
+.hero h1 {
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.container {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+  max-width:1000px;
+  margin:40px auto 80px;
+  padding:0 20px;
+}
+
+.info {
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+.info p {
+  margin:12px 0;
+}
+
+.form {
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+input, textarea {
+  width:100%;
+  padding:12px;
+  margin-top:12px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:14px;
+}
+
+textarea {
+  height:120px;
+  resize:none;
+}
+
+button {
+  width:100%;
+  margin-top:15px;
+  padding:14px;
+  border:none;
+  background:#111;
+  color:white;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:15px;
+  transition:0.3s;
+}
+
+button:hover {
+  background:#3a6ff7;
+  transform:translateY(-2px);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <b>💙 Свет Добра</b>
+  <div>
+    <a href="glavnaya.html">Главная</a>
+    <a href="info.html">О фонде</a>
+    <a href="help.html">Волонтёрство</a>
+    <a href="donat.html">Пожертвовать</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Свяжитесь с нами</h1>
+  <p>Мы отвечаем на все обращения в течение 24 часов</p>
+</div>
+
+<div class="container">
+
+  <div class="info">
+    <h2>Контакты</h2>
+    <p>📧 Email: info@svet-dobra.ru</p>
+    <p>📞 Телефон: +7 (900) 123-45-67</p>
+    <p>📍 Адрес: Россия г. Москва Цветной Бульвар</p>
+
+    <h3>Чем мы можем помочь:</h3>
+    <p>✔ Вопросы о помощи</p>
+    <p>✔ Заявка на поддержку</p>
+    <p>✔ Сотрудничество</p>
+    <p>✔ Волонтёрство</p>
+  </div>
+
+  <div class="form">
+    <h2>Оставить заявку</h2>
+
+    <input type="text" placeholder="Ваше имя">
+    <input type="email" placeholder="Email или телефон">
+
+    <input type="text" placeholder="Тема обращения">
+
+    <textarea placeholder="Опишите ваш вопрос или просьбу"></textarea>
+
+    <button onclick="alert('Ваше сообщение отправлено 💙 Мы скоро свяжемся с вами!')">
+      Отправить
+    </button>
+  </div>
+
+</div>
+
+</body>
+</html>
